@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Block Party Web — websites for New York neighborhood businesses</title>
+<meta name="description" content="Simple, mobile-friendly websites for New York's neighborhood businesses. We make you a free sample homepage first.">
+<style>
+  :root { --red: #e4572e; --ink: #17181c; --muted: #5d6370; --cream: #fff7ef; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: var(--ink); line-height: 1.55; }
+  a { color: inherit; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: 20px 6vw; }
+  .logo { font-weight: 800; font-size: 20px; letter-spacing: -.01em; display: flex; align-items: center; gap: 10px; }
+  .logo i { width: 28px; height: 28px; border-radius: 7px; background: repeating-linear-gradient(45deg, var(--red) 0 6px, #ffb703 6px 12px); display: inline-block; }
+  header a.cta { background: var(--ink); color: #fff; padding: 10px 16px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 15px; }
+  .hero { background: var(--cream); padding: 80px 6vw 72px; }
+  h1 { font-size: clamp(36px, 6vw, 64px); line-height: 1.05; max-width: 15ch; letter-spacing: -.02em; }
+  h1 span { color: var(--red); }
+  .hero p { font-size: 20px; color: var(--muted); max-width: 44ch; margin-top: 18px; }
+  .btn { display: inline-block; margin-top: 28px; background: var(--red); color: #fff; padding: 15px 24px; border-radius: 12px; font-weight: 700; text-decoration: none; }
+  section { padding: 72px 6vw; }
+  h2 { font-size: 32px; margin-bottom: 28px; letter-spacing: -.01em; }
+  .steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; counter-reset: s; }
+  .step { border: 1px solid #ececef; border-radius: 16px; padding: 24px; }
+  .step::before { counter-increment: s; content: counter(s); display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--ink); color: #fff; font-weight: 700; margin-bottom: 14px; }
+  .step h3 { margin-bottom: 6px; }
+  .step p, .plan p, li { color: var(--muted); }
+  .pricing { background: #f7f7f9; }
+  .plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; max-width: 860px; }
+  .plan { background: #fff; border: 1px solid #ececef; border-radius: 16px; padding: 28px; }
+  .plan.best { border: 2px solid var(--red); }
+  .tag { display: inline-block; background: var(--red); color: #fff; font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; margin-bottom: 10px; }
+  .price { font-size: 40px; font-weight: 800; color: var(--ink); }
+  .price small { font-size: 16px; font-weight: 600; color: var(--muted); }
+  .setup { margin-top: 18px; color: var(--muted); }
+  ul { margin-top: 26px; padding-left: 20px; max-width: 640px; }
+  li { padding: 6px 0; }
+  .contact { text-align: left; }
+  .contact a { color: var(--red); font-weight: 700; }
+  footer { padding: 28px 6vw; color: var(--muted); font-size: 14px; border-top: 1px solid #ececef; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo"><i></i>Block Party Web</div>
+  <a class="cta" href="mailto:blockpartywebnyc@gmail.com?subject=Free%20sample%20homepage">Get a free sample</a>
+</header>
+
+<div class="hero">
+  <h1>Websites for the shops that make the <span>neighborhood</span>.</h1>
+  <p>We build simple, mobile-friendly websites for New York's local businesses. We'll make you a free sample homepage first, so you can see it before you pay anything.</p>
+  <a class="btn" href="mailto:blockpartywebnyc@gmail.com?subject=Free%20sample%20homepage">Ask for your free sample</a>
+</div>
+
+<section>
+  <h2>How it works</h2>
+  <div class="steps">
+    <div class="step"><h3>We make a free sample</h3><p>Tell us your business name. We'll design a sample homepage for you, at no cost.</p></div>
+    <div class="step"><h3>You decide</h3><p>Like it? We finish the site with your photos, services and hours. Don't like it? No charge.</p></div>
+    <div class="step"><h3>We keep it running</h3><p>We host it, keep it up to date, and make your changes when you send them.</p></div>
+  </div>
+</section>
+
+<section class="pricing">
+  <h2>Simple pricing</h2>
+  <div class="plans">
+    <div class="plan"><div class="price">$80<small>/month</small></div><p>Hosting, updates and changes whenever you need them. Cancel anytime.</p></div>
+    <div class="plan best"><span class="tag">2 months free</span><div class="price">$800<small>/year</small></div><p>Everything in the monthly plan, paid once a year.</p></div>
+  </div>
+  <p class="setup">Plus a one-time $500 setup fee to design and launch your site.</p>
+  <ul>
+    <li>Looks great on phones, where most of your customers find you</li>
+    <li>Your hours, address, phone and directions, always up to date</li>
+    <li>Tap-to-call and Google Maps buttons</li>
+    <li>Help connecting your own web address</li>
+    <li>Send us changes by email and we'll make them</li>
+  </ul>
+</section>
+
+<section class="contact">
+  <h2>Let's talk</h2>
+  <p>Email <a href="mailto:blockpartywebnyc@gmail.com">blockpartywebnyc@gmail.com</a> and we'll send you a free sample homepage.</p>
+</section>
+
+<footer>© 2026 Block Party Web · New York, NY</footer>
+</body>
+</html>
