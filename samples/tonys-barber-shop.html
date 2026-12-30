@@ -83,8 +83,8 @@ h2{font-size:clamp(40px,8vw,92px)}
 .clock{position:absolute;left:0;right:0;top:clamp(54px,9svh,96px);text-align:center;font-size:clamp(100px,30.5vw,330px);line-height:.8;color:#f3eee0;font-variant-numeric:tabular-nums lining-nums;letter-spacing:-.03em}
 #chair{position:absolute;left:50%;top:54%;height:min(76svh,150vw);aspect-ratio:4/5;transform:translate(-50%,-46%)}
 .beats{position:absolute;left:0;right:0;bottom:max(38px,6svh);text-align:center}
-.beats p{position:absolute;left:0;right:0;bottom:0;padding-inline:22px;font-size:clamp(29px,5vw,58px);opacity:0;transform:translateY(14px);transition:opacity .35s,transform .35s;text-shadow:0 2px 24px rgba(5,40,33,.8)}
-.beats p.on{opacity:1;transform:none}
+.beats p{position:absolute;left:0;right:0;bottom:0;padding-inline:22px;font-size:clamp(29px,5vw,58px);opacity:0;transform:translateY(14px);transition:opacity .14s,transform .14s;text-shadow:0 2px 24px rgba(5,40,33,.8)}
+.beats p.on{opacity:1;transform:none;transition:opacity .35s .16s,transform .35s .16s}
 @media (min-width:900px) and (min-aspect-ratio:1/1){.clock{top:50%;transform:translateY(-50%);font-size:min(33vw,62svh)}#chair{height:88svh;top:50%;transform:translate(-50%,-49%)}}
 </style>
 <section class="ride" id="ride" aria-label="An eleven minute haircut">
